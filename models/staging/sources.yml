@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: raw
+    database: ECOM_RAW
+    schema: PUBLIC
+    tables:
+      - name: customers_raw
+      - name: products_raw
+      - name: orders_raw
+      - name: order_items_raw
+      - name: payments_raw
+      - name: mktg_spend_raw
+      - name: web_events_raw
+      - name: country_ref_raw
+      - name: exchange_rates_raw
